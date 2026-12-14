@@ -1,69 +1,67 @@
-# desafio-frameworks-vue
+# Desafío Frameworks — Nuxt + Vuetify
 
-## Build Setup
+> Aplicación universal con Nuxt.js y Vuetify.
+
+## Descripción
+
+Desafío de frameworks resuelto con **Nuxt.js**, aprovechando su enrutado basado en el directorio `pages/`, el store integrado y los layouts. La capa visual usa **Vuetify** a través del módulo oficial de Nuxt.
+
+## Stack
+
+- Nuxt.js 2
+- Vue 2
+- Vuetify
+- SCSS
+
+## Directorios de Nuxt
+
+| Directorio | Contenido |
+|---|---|
+| `pages/` | Vistas; generan las rutas automáticamente |
+| `components/` | Componentes Vue reutilizables |
+| `layouts/` | Plantillas de página |
+| `store/` | Store de Vuex |
+| `assets/` | Recursos sin compilar (Sass, imágenes, fuentes) |
+| `static/` | Archivos servidos tal cual desde la raíz |
+
+## Requisitos
+
+- Node.js
+
+## Instalación y uso
 
 ```bash
-# install dependencies
-$ npm install
-
-# serve with hot reload at localhost:3000
-$ npm run dev
-
-# build for production and launch server
-$ npm run build
-$ npm run start
-
-# generate static project
-$ npm run generate
+npm install
+npm run dev          # http://localhost:3000
+npm run build && npm run start
+npm run generate    # sitio estático
 ```
 
-For detailed explanation on how things work, check out the [documentation](https://nuxtjs.org).
+## Estructura del proyecto
 
-## Special Directories
-
-You can create the following extra directories, some of which have special behaviors. Only `pages` is required; you can delete them if you don't want to use their functionality.
-
-### `assets`
-
-The assets directory contains your uncompiled assets such as Stylus or Sass files, images, or fonts.
-
-More information about the usage of this directory in [the documentation](https://nuxtjs.org/docs/2.x/directory-structure/assets).
-
-### `components`
-
-The components directory contains your Vue.js components. Components make up the different parts of your page and can be reused and imported into your pages, layouts and even other components.
-
-More information about the usage of this directory in [the documentation](https://nuxtjs.org/docs/2.x/directory-structure/components).
-
-### `layouts`
-
-Layouts are a great help when you want to change the look and feel of your Nuxt app, whether you want to include a sidebar or have distinct layouts for mobile and desktop.
-
-More information about the usage of this directory in [the documentation](https://nuxtjs.org/docs/2.x/directory-structure/layouts).
-
-
-### `pages`
-
-This directory contains your application views and routes. Nuxt will read all the `*.vue` files inside this directory and setup Vue Router automatically.
-
-More information about the usage of this directory in [the documentation](https://nuxtjs.org/docs/2.x/get-started/routing).
-
-### `plugins`
-
-The plugins directory contains JavaScript plugins that you want to run before instantiating the root Vue.js Application. This is the place to add Vue plugins and to inject functions or constants. Every time you need to use `Vue.use()`, you should create a file in `plugins/` and add its path to plugins in `nuxt.config.js`.
-
-More information about the usage of this directory in [the documentation](https://nuxtjs.org/docs/2.x/directory-structure/plugins).
-
-### `static`
-
-This directory contains your static files. Each file inside this directory is mapped to `/`.
-
-Example: `/static/robots.txt` is mapped as `/robots.txt`.
-
-More information about the usage of this directory in [the documentation](https://nuxtjs.org/docs/2.x/directory-structure/static).
-
-### `store`
-
-This directory contains your Vuex store files. Creating a file in this directory automatically activates Vuex.
-
-More information about the usage of this directory in [the documentation](https://nuxtjs.org/docs/2.x/directory-structure/store).
+```
+assets/
+    variables.scss
+components/
+    RYMLogo.vue
+layouts/
+    default.vue
+    error.vue
+pages/
+    index.vue
+    inspire.vue
+    integrantes.vue
+static/
+    favicon.ico
+    Rick-and-Morty-Total-Rickall-logo.jpg
+    v.png
+    vuetify-logo.svg
+store/
+    README.md
+.editorconfig
+.gitignore
+nuxt.config.js
+package-lock.json
+package.json
+README.md
+```
